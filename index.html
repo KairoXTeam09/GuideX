@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guidex — Delhi NCR &amp; Vrindavan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip_main">Skip to places</a>
+
+  <header class="site-header" id="header">
+    <div class="wrap header__row">
+      <a class="brand brand--reverse" href="index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">GuideX</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#destinations" data-i18n="nav_dest">Destinations</a>
+        <a href="#mood" data-i18n="nav_mood">Pick by mood</a>
+        <a href="#notes" data-i18n="nav_notes">Travel notes</a>
+        <div class="language-picker">
+          <span class="lang-badge" id="active-lang-badge">EN</span>
+          <label for="language-select" class="visually-hidden">Choose language</label>
+          <select id="language-select" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+          </select>
+        </div>
+        <a class="nav__cta" href="#destinations" data-i18n="nav_cta">Plan a trip</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="kicker" data-i18n="hero_kicker">Delhi NCR &amp; Braj</p>
+          <h1 data-i18n="hero_h1">Four places worth a <em>proper</em> weekend.</h1>
+          <p class="lead" data-i18n="hero_lead">Forts and flyovers, evening temple lights and glass towers. Here is where to go, when to go, and what to skip, written like advice from a friend who has been there.</p>
+
+          <div class="hero__actions">
+            <a class="btn" href="#destinations" data-i18n="btn_start">Start exploring</a>
+            <a class="link-arrow" href="#mood" data-i18n="btn_mood">Not sure? Pick by mood</a>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="arch" style="--img: url('https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80')"></div>
+          <figure class="polaroid" style="--img: url('https://i.pinimg.com/736x/00/c8/e1/00c8e128138e7cddb63dc7fe0d4d24cd.jpg')">
+            <span data-i18n="idx_polaroid">Vrindavan &amp; Delhi NCR</span>
+          </figure>
+          <span class="scribble" data-i18n="idx_scribble">four spots,<br>easy weekend hops</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations" id="destinations">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="shortlist_kicker">The shortlist</p>
+          <h2 data-i18n="shortlist_h2">Pick a place, <em>any</em> place.</h2>
+        </div>
+
+        <div class="grid">
+          <a class="place place--wide reveal" href="delhi.html" style="--img: url('https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1200&q=80')">
+            <span class="place__num">01</span>
+            <span class="place__arrow" aria-hidden="true">↗</span>
+            <div class="place__info">
+              <h3 data-i18n="idx_delhi_title">New Delhi / Delhi</h3>
+              <p data-i18n="delhi_desc">India Gate at dusk, the Red Fort, Qutub Minar, and bustling lanes, markets, and museums across the city.</p>
+              <ul class="meta">
+                <li data-i18n="delhi_tag">History &amp; markets</li>
+                <li data-i18n="season">Best: Oct to Mar</li>
+              </ul>
+            </div>
+          </a>
+
+          <a class="place place--narrow reveal" href="noida.html" style="--img: url('https://i.pinimg.com/736x/fc/0f/52/fc0f52fdd21d857a27bfd3937846adab.jpg')">
+            <span class="place__num">02</span>
+            <span class="place__arrow" aria-hidden="true">↗</span>
+            <div class="place__info">
+              <h3 data-i18n="idx_noida_title">Greater Noida / Noida</h3>
+              <p data-i18n="noida_desc">Metro-linked stops, wetlands, parks, and shopping hubs across Noida and Greater Noida.</p>
+              <ul class="meta">
+                <li data-i18n="noida_tag">Parks &amp; leisure</li>
+                <li data-i18n="season">Best: Oct to Mar</li>
+              </ul>
+            </div>
+          </a>
+
+          <a class="place place--narrow reveal" href="vrindavan.html" style="--img: url('https://i.pinimg.com/736x/00/c8/e1/00c8e128138e7cddb63dc7fe0d4d24cd.jpg')">
+            <span class="place__num">03</span>
+            <span class="place__arrow" aria-hidden="true">↗</span>
+            <div class="place__info">
+              <h3 data-i18n="vr_name">Vrindavan</h3>
+              <p data-i18n="vrindavan_desc">Evening illumination at Prem Mandir, kirtans at ISKCON, narrow lanes to Banke Bihari, and sunset at Keshi Ghat.</p>
+              <ul class="meta">
+                <li data-i18n="vrindavan_tag">Temples &amp; devotion</li>
+                <li data-i18n="season">Best: Oct to Mar</li>
+              </ul>
+            </div>
+          </a>
+
+          <a class="place place--wide reveal" href="gurugram.html" style="--img: url('https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=1200&q=80')">
+            <span class="place__num">04</span>
+            <span class="place__arrow" aria-hidden="true">↗</span>
+            <div class="place__info">
+              <h3 data-i18n="gurugram_title">Gurugram</h3>
+              <p data-i18n="gurugram_desc">Rapid and Yellow Metro food and hangout hubs alongside outskirts escapes like Sultanpur and Aravali Biodiversity Park.</p>
+              <ul class="meta">
+                <li data-i18n="gurugram_tag">Hubs &amp; nature</li>
+                <li data-i18n="season">Best: Oct to Mar</li>
+              </ul>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mood" id="mood">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="mood_kicker">Can't decide?</p>
+          <h2 data-i18n="mood_h2">Pick by <em>mood</em>.</h2>
+        </div>
+
+        <ul class="mood__list reveal">
+          <li>
+            <a href="vrindavan.html">
+              <span data-i18n="mood_1">Take me where time stand still.</span>
+              <strong>Vrindavan →</strong>
+            </a>
+          </li>
+          <li>
+            <a href="delhi.html">
+              <span data-i18n="mood_2">Let me wander through stories of the past.</span>
+              <strong>Delhi →</strong>
+            </a>
+          </li>
+          <li>
+            <a href="noida.html">
+              <span data-i18n="mood_3">Somewhere the air feels lighter</span>
+              <strong>Noida →</strong>
+            </a>
+          </li>
+          <li>
+            <a href="gurugram.html">
+              <span data-i18n="mood_4">Give me a night worth remembering</span>
+              <strong>Gurugram →</strong>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="notes" id="notes">
+      <div class="wrap notes__grid">
+        <div class="reveal">
+          <p class="kicker" data-i18n="notes_kicker">Before you go</p>
+          <h2 data-i18n="notes_h2">Small things that <em>save</em> a trip.</h2>
+        </div>
+
+        <ol class="notes__list reveal">
+          <li data-i18n="note_1"><b>Go early.</b> Temples, groves, and monuments are calmer and the light is better in the morning.</li>
+          <li data-i18n="note_2"><b>Plan local hops.</b> Use metro lines in NCR and e-rickshaws or walking in narrow temple lanes.</li>
+          <li data-i18n="note_3"><b>Carry cash</b> for small shrines, e-rickshaws, and local lanes.</li>
+          <li data-i18n="note_4"><b>Check timings.</b> Darshan, aarti, and weekly closures vary, so confirm before you leave.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <div>
+        <p class="footer__brand">GuideX</p>
+        <p class="footer__small" data-i18n="footer_sub">A student project, made with care.</p>
+      </div>
+      <ul class="footer__nav">
+        <li><a href="delhi.html">Delhi</a></li>
+        <li><a href="noida.html">Noida</a></li>
+        <li><a href="gurugram.html">Gurugram</a></li>
+        <li><a href="vrindavan.html">Vrindavan</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> GuideX</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

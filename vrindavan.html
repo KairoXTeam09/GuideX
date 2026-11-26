@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guidex — Vrindavan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip_main">Skip to places</a>
+
+  <header class="site-header" id="header">
+    <div class="wrap header__row">
+      <a class="brand brand--reverse" href="index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">GuideX</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="index.html#destinations" data-i18n="nav_dest">Destinations</a>
+        <a href="index.html#mood" data-i18n="nav_mood">Pick by mood</a>
+        <a href="index.html#notes" data-i18n="nav_notes">Travel notes</a>
+        <div class="language-picker">
+          <span class="lang-badge" id="active-lang-badge">EN</span>
+          <label for="language-select" class="visually-hidden">Choose language</label>
+          <select id="language-select" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+          </select>
+        </div>
+        <a class="nav__cta" href="index.html#destinations" data-i18n="nav_cta">Plan a trip</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--city">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="crumbs"><a href="index.html" data-i18n="crumb_home">Home</a> / <span data-i18n="vr_name">Vrindavan</span></p>
+          <p class="kicker" data-i18n="vr_kicker">Baseline: Prem Mandir (0 km)</p>
+          <h1 data-i18n="vr_h1">Carved marble, temple bells, and <em>devotional</em> evenings.</h1>
+          <p class="lead" data-i18n="vr_lead">From evening illumination at Prem Mandir and kirtans at ISKCON to narrow lanes around Banke Bihari and sunset at Keshi Ghat—with distances from Prem Mandir, travel times, e-rickshaw fares, and visiting tips.</p>
+
+          <div class="jump">
+            <a href="#temples"><span data-i18n="vr_jump_1">Major Temples</span> <small>04</small></a>
+            <a href="#groves"><span data-i18n="vr_jump_2">Groves &amp; Yamuna</span> <small>03</small></a>
+            <a href="#heritage"><span data-i18n="vr_jump_3">Heritage Shrines</span> <small>03</small></a>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="arch" style="--img: url('https://i.pinimg.com/736x/eb/a6/f1/eba6f1f0d415370b0594af5ee336a161.jpg')"></div>
+          <figure class="polaroid" style="--img: url('https://i.pinimg.com/736x/5d/f1/fe/5df1feb87df747544760173cfeb5bb44.jpg')">
+            <span data-i18n="vr_polaroid">Prem Mandir &amp; Banke Bihari</span>
+          </figure>
+          <span class="scribble" data-i18n="vr_scribble">no metro in town,<br>take an e-rickshaw</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts">
+      <div class="wrap">
+        <div class="facts__grid reveal">
+          <div class="fact">
+            <b data-i18n="vr_f1_b">10 Spots</b>
+            <span data-i18n="vr_f1_s">All distances measured from Prem Mandir (0 km starting point).</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="vr_f2_b">0 – 4 km</b>
+            <span data-i18n="vr_f2_s">5–20 min hops across temples, sacred groves, and Keshi Ghat.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="vr_f3_b">₹50 – ₹200</b>
+            <span data-i18n="vr_f3_s">Metro not available in Vrindavan; local e-rickshaw / auto range.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="vr_f4_b">20 min – 2h</b>
+            <span data-i18n="vr_f4_s">Typical time per stop across morning, darshan &amp; evening hours.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. MAJOR TEMPLES -->
+    <section class="cat cat--tint" id="temples">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">01</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="vr_c1_k">Reference point &amp; darshan</p>
+            <h2 data-i18n="vr_c1_h">Marble, Kirtans &amp; <em>Darshan</em>.</h2>
+            <p data-i18n="vr_c1_p">Prem Mandir serves as the 0 km reference point, followed by ISKCON nearby and narrow temple lanes toward Banke Bihari and Radha Raman.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">01</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s1_t">Prem Mandir</h3>
+              <p data-i18n="vr_s1_d">White marble architecture, carvings and evening illumination.</p>
+              <span class="spot__area" data-i18n="vr_s1_a">0 km (starting point) • Metro: Not available in Vrindavan • Best: Evening • Duration: 1–2 hours • Tip: Use as the reference point for all distances</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s1_tag">1–2 hours</span>
+              <span class="dist">0 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">02</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s2_t">ISKCON Temple (Krishna Balaram Mandir)</h3>
+              <p data-i18n="vr_s2_d">Kirtans, devotional atmosphere and temple campus.</p>
+              <span class="spot__area" data-i18n="vr_s2_a">0.6–1 km • 5–10 min • Est. Fare: ₹50–100 • Metro: Not available in Vrindavan • Best: Morning / evening aarti • Duration: 45–60 min • Tip: Check aarti timings before visiting</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s2_tag">₹50–100</span>
+              <span class="dist">0.6–1 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">03</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s3_t">Banke Bihari Temple</h3>
+              <p data-i18n="vr_s3_d">One of the best-known Krishna temples.</p>
+              <span class="spot__area" data-i18n="vr_s3_a">2.5–3 km • 10–20 min • Est. Fare: ₹80–150 • Best: During darshan hours • Duration: 45–90 min • Tip: Narrow lanes; vehicle may not reach the entrance—walk or take an e-rickshaw for the final stretch</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s3_tag">₹80–150</span>
+              <span class="dist">2.5–3 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">04</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s4_t">Radha Raman Temple</h3>
+              <p data-i18n="vr_s4_d">Historic temple and traditional worship.</p>
+              <span class="spot__area" data-i18n="vr_s4_a">3–3.5 km • 10–20 min • Est. Fare: ₹100–180 • Metro: Not available in Vrindavan • Best: Morning / evening • Duration: 20–30 min • Tip: Expect narrow lanes near the temple</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s4_tag">₹100–180</span>
+              <span class="dist">3–3.5 km</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 02. SACRED GROVES & YAMUNA -->
+    <section class="cat cat--dark" id="groves">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">02</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="vr_c2_k">Sacred groves &amp; riverfront</p>
+            <h2 data-i18n="vr_c2_h">Groves &amp; <em>Yamuna</em>.</h2>
+            <p data-i18n="vr_c2_p">Daytime sacred groves and Yamuna riverfront ghat located 2.5–3.5 km from Prem Mandir.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">05</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s5_t">Nidhivan</h3>
+              <p data-i18n="vr_s5_d">Sacred grove associated with Radha-Krishna traditions.</p>
+              <span class="spot__area" data-i18n="vr_s5_a">2.5–3 km • 10–15 min • Est. Fare: ₹80–150 • Best: Morning / daytime opening hours • Duration: 30–60 min • Tip: Follow site rules and posted visiting hours</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s5_tag">₹80–150</span>
+              <span class="dist">2.5–3 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">06</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s6_t">Seva Kunj</h3>
+              <p data-i18n="vr_s6_d">Sacred garden and devotional heritage.</p>
+              <span class="spot__area" data-i18n="vr_s6_a">2.5–3 km • 10–15 min • Est. Fare: ₹80–150 • Best: Morning / daytime opening hours • Duration: 20–30 min • Tip: Check opening hours locally</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s6_tag">₹80–150</span>
+              <span class="dist">2.5–3 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">07</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s7_t">Keshi Ghat</h3>
+              <p data-i18n="vr_s7_d">Historic Yamuna riverfront, architecture and evening aarti.</p>
+              <span class="spot__area" data-i18n="vr_s7_a">2.8–3.5 km • 15–20 min • Est. Fare: ₹100–180 • Best: Near sunset • Duration: 30–45 min • Tip: Aarti timing varies; confirm on the day</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s7_tag">₹100–180</span>
+              <span class="dist">2.8–3.5 km</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03. HERITAGE SHRINES -->
+    <section class="cat" id="heritage">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">03</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="vr_c3_k">Historic architecture</p>
+            <h2 data-i18n="vr_c3_h">Heritage <em>Temples</em>.</h2>
+            <p data-i18n="vr_c3_p">Historic South Indian-style and red sandstone temples roughly 3.5–4 km from Prem Mandir.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">08</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s8_t">Rangji Temple</h3>
+              <p data-i18n="vr_s8_d">Distinctive South Indian-style architecture and large gateway.</p>
+              <span class="spot__area" data-i18n="vr_s8_a">3.5–3.7 km • 10–20 min • Est. Fare: ₹100–180 • Best: Morning • Duration: 30–45 min • Tip: Check temple visiting hours</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s8_tag">₹100–180</span>
+              <span class="dist">3.5–3.7 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">09</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s9_t">Govind Dev Ji Temple</h3>
+              <p data-i18n="vr_s9_d">Historic red sandstone temple architecture.</p>
+              <span class="spot__area" data-i18n="vr_s9_a">Approx. 3.5 km • 10–20 min • Est. Fare: ₹100–180 • Best: Morning • Duration: Around 30 min • Tip: Combine with nearby heritage temples</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s9_tag">₹100–180</span>
+              <span class="dist">~3.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">10</span>
+            <div class="spot__body">
+              <h3 data-i18n="vr_s10_t">Madan Mohan Temple</h3>
+              <p data-i18n="vr_s10_d">One of Vrindavan's oldest temple sites.</p>
+              <span class="spot__area" data-i18n="vr_s10_a">3.5–4 km • 15–20 min • Est. Fare: ₹100–200 • Best: Morning / evening • Duration: Around 30 min • Tip: Some approach sections may involve walking</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag" data-i18n="vr_s10_tag">₹100–200</span>
+              <span class="dist">3.5–4 km</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <div>
+        <p class="footer__brand">GuideX</p>
+        <p class="footer__small" data-i18n="footer_sub">A student project, made with care.</p>
+      </div>
+      <ul class="footer__nav">
+        <li><a href="delhi.html">Delhi</a></li>
+        <li><a href="noida.html">Noida</a></li>
+        <li><a href="gurugram.html">Gurugram</a></li>
+        <li><a href="vrindavan.html">Vrindavan</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> GuideX</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guidex — New Delhi / Delhi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip_main">Skip to places</a>
+
+  <header class="site-header" id="header">
+    <div class="wrap header__row">
+      <a class="brand brand--reverse" href="index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">GuideX</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="index.html#destinations" data-i18n="nav_dest">Destinations</a>
+        <a href="index.html#mood" data-i18n="nav_mood">Pick by mood</a>
+        <a href="index.html#notes" data-i18n="nav_notes">Travel notes</a>
+        <div class="language-picker">
+          <span class="lang-badge" id="active-lang-badge">EN</span>
+          <label for="language-select" class="visually-hidden">Choose language</label>
+          <select id="language-select" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+          </select>
+        </div>
+        <a class="nav__cta" href="index.html#destinations" data-i18n="nav_cta">Plan a trip</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--city">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="crumbs"><a href="index.html" data-i18n="crumb_home">Home</a> / <span data-i18n="dl_name">New Delhi / Delhi</span></p>
+          <p class="kicker" data-i18n="dl_kicker">Baseline: New Delhi Railway Station</p>
+          <h1 data-i18n="dl_h1">Old stones, crowded bazaars, and <em>metro</em> hops.</h1>
+          <p class="lead" data-i18n="dl_lead">From Mughal tombs and India Gate to Chandni Chowk lanes, bustling markets, and museums—with nearest metro stations and approximate cab fares from New Delhi Railway Station.</p>
+
+          <div class="jump">
+            <a href="#heritage"><span data-i18n="dl_jump_1">Heritage &amp; Shrines</span> <small>01</small></a>
+            <a href="#markets"><span data-i18n="dl_jump_2">Famous Markets</span> <small>02</small></a>
+            <a href="#museums"><span data-i18n="dl_jump_3">Museums</span> <small>03</small></a>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="arch" style="--img: url('https://i.pinimg.com/736x/64/1f/3b/641f3bfbef97004c7e1f2c35c1e7ff8b.jpg')"></div>
+          <figure class="polaroid" style="--img: url('https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=80')">
+            <span data-i18n="dl_polaroid">Old &amp; New Delhi</span>
+          </figure>
+          <span class="scribble" data-i18n="dl_scribble">metro first,<br>verify closures</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts">
+      <div class="wrap">
+        <div class="facts__grid reveal">
+          <div class="fact">
+            <b data-i18n="dl_f1_b">23 Spots</b>
+            <span data-i18n="dl_f1_s">Monuments, heritage sites, temples, gardens, markets &amp; museums.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="dl_f2_b">2.5 – 19 km</b>
+            <span data-i18n="dl_f2_s">Approximate cab distance range from New Delhi Railway Station.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="dl_f3_b">₹80 – ₹540</b>
+            <span data-i18n="dl_f3_s">Estimated one-way app cab range; verify live traffic &amp; fares.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="dl_f4_b">4h / 7h</b>
+            <span data-i18n="dl_f4_s">Suggested 2-day itinerary sightseeing (Day 1: 4h, Day 2: 7h).</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. MONUMENTS, HERITAGE & SHRINES -->
+    <section class="cat cat--tint" id="heritage">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">01</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="dl_c1_k">Landmarks &amp; architecture</p>
+            <h2 data-i18n="dl_c1_h">Monuments, <em>Heritage</em> &amp; Shrines.</h2>
+            <p data-i18n="dl_c1_p">Day 1 pairs Red Fort &amp; Jantar Mantar with an evening India Gate stroll; Day 2 covers Qutub Minar, Lotus Temple, Humayun's Tomb &amp; Lodhi Garden.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">01</span>
+            <div class="spot__body">
+              <h3>India Gate</h3>
+              <p>Iconic war memorial arch and central promenade, best experienced in the evening.</p>
+              <span class="spot__area">Nearest: Central Secretariat / Khan Market • ~4 km • Est. Cab: ₹120–₹180</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow / Violet</span>
+              <span class="dist">~4 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">02</span>
+            <div class="spot__body">
+              <h3>Red Fort (Lal Qila)</h3>
+              <p>17th-century Mughal sandstone fortress in Old Delhi (closed Mondays).</p>
+              <span class="spot__area">Nearest: Lal Qila • Violet Line • ~4.5 km • Est. Cab: ₹130–₹200</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Violet Line</span>
+              <span class="dist">~4.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">03</span>
+            <div class="spot__body">
+              <h3>Jama Masjid</h3>
+              <p>Historic Mughal congregational mosque overlooking Old Delhi's bustling lanes.</p>
+              <span class="spot__area">Nearest: Jama Masjid • Violet Line • ~4 km • Est. Cab: ₹120–₹180</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Violet Line</span>
+              <span class="dist">~4 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">04</span>
+            <div class="spot__body">
+              <h3>Qutub Minar</h3>
+              <p>UNESCO World Heritage brick minaret and surrounding medieval complex in Mehrauli.</p>
+              <span class="spot__area">Nearest: Qutub Minar • Yellow Line • ~16 km • Est. Cab: ₹340–₹480</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow Line</span>
+              <span class="dist">~16 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">05</span>
+            <div class="spot__body">
+              <h3>Humayun's Tomb</h3>
+              <p>Garden-tomb architecture that inspired the Taj Mahal (closed Mondays for select sections; verify timings).</p>
+              <span class="spot__area">Nearest: JLN Stadium • Violet Line • ~8 km • Est. Cab: ₹200–₹290</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Violet Line</span>
+              <span class="dist">~8 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">06</span>
+            <div class="spot__body">
+              <h3>Lotus Temple</h3>
+              <p>Flower-shaped Bahá'í House of Worship set amid landscaped gardens (closed Mondays).</p>
+              <span class="spot__area">Nearest: Kalkaji Mandir • Violet / Magenta Line • ~15 km • Est. Cab: ₹320–₹450</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Violet / Magenta</span>
+              <span class="dist">~15 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">07</span>
+            <div class="spot__body">
+              <h3>Akshardham Temple</h3>
+              <p>Carved stone temple complex, exhibitions, and evening water show (closed Mondays).</p>
+              <span class="spot__area">Nearest: Akshardham • Blue Line • ~10 km • Est. Cab: ₹240–₹340</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Blue Line</span>
+              <span class="dist">~10 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">08</span>
+            <div class="spot__body">
+              <h3>Lodhi Garden</h3>
+              <p>Breezy 15th-century tombs, walking paths, and shaded lawns in central New Delhi.</p>
+              <span class="spot__area">Nearest: Jor Bagh • Yellow Line • ~7 km • Est. Cab: ₹180–₹260</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow Line</span>
+              <span class="dist">~7 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">09</span>
+            <div class="spot__body">
+              <h3>Jantar Mantar</h3>
+              <p>18th-century astronomical observatory instruments near Connaught Place.</p>
+              <span class="spot__area">Nearest: Patel Chowk / Rajiv Chowk • Yellow / Blue • ~2.5 km • Est. Cab: ₹80–₹130</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow / Blue</span>
+              <span class="dist">~2.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">10</span>
+            <div class="spot__body">
+              <h3>Agrasen ki Baoli</h3>
+              <p>Historic stepped well tucked into the lanes off Hailey Road near Connaught Place.</p>
+              <span class="spot__area">Nearest: Barakhamba Road / Janpath • ~3 km • Est. Cab: ₹90–₹140</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Blue / Violet</span>
+              <span class="dist">~3 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">11</span>
+            <div class="spot__body">
+              <h3>Bangla Sahib Gurudwara</h3>
+              <p>Serene Sikh shrine with its sacred sarovar pool and community langar kitchen.</p>
+              <span class="spot__area">Nearest: Patel Chowk / Shivaji Stadium • ~2.5 km • Est. Cab: ₹80–₹130</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow / Orange</span>
+              <span class="dist">~2.5 km</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 02. FAMOUS MARKETS -->
+    <section class="cat cat--dark" id="markets">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">02</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="dl_c2_k">Shopping &amp; street bites</p>
+            <h2 data-i18n="dl_c2_h">Famous <em>Markets</em>.</h2>
+            <p data-i18n="dl_c2_p">Check weekly closures (several markets see closures or fewer stalls on Mondays) and verify live metro routes before leaving.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">12</span>
+            <div class="spot__body">
+              <h3>Chandni Chowk</h3>
+              <p>Historic Old Delhi wholesale lanes, spice market, and legendary street food.</p>
+              <span class="spot__area">Nearest: Chandni Chowk • Yellow Line • ~3.5 km • Est. Cab: ₹110–₹160</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow Line</span>
+              <span class="dist">~3.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">13</span>
+            <div class="spot__body">
+              <h3>Connaught Place (CP)</h3>
+              <p>Georgian-style colonnades, bookshops, cafes, and central Delhi hangout hub.</p>
+              <span class="spot__area">Nearest: Rajiv Chowk • Blue &amp; Yellow Line • ~2.5 km • Est. Cab: ₹80–₹130</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Blue / Yellow</span>
+              <span class="dist">~2.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">14</span>
+            <div class="spot__body">
+              <h3>Sarojini Nagar Market</h3>
+              <p>Bustling export-surplus apparel and accessories street market (closed Mondays).</p>
+              <span class="spot__area">Nearest: Sarojini Nagar • Pink Line • ~10 km • Est. Cab: ₹240–₹340</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Pink Line</span>
+              <span class="dist">~10 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">15</span>
+            <div class="spot__body">
+              <h3>Dilli Haat (INA)</h3>
+              <p>Open-air crafts bazaar and regional state food stalls across India.</p>
+              <span class="spot__area">Nearest: Dilli Haat – INA • Yellow &amp; Pink Line • ~9.5 km • Est. Cab: ₹230–₹320</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow / Pink</span>
+              <span class="dist">~9.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">16</span>
+            <div class="spot__body">
+              <h3>Khan Market</h3>
+              <p>Compact U-shaped market lined with independent bookstores, boutiques, and cafes.</p>
+              <span class="spot__area">Nearest: Khan Market • Violet Line • ~6 km • Est. Cab: ₹160–₹230</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Violet Line</span>
+              <span class="dist">~6 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">17</span>
+            <div class="spot__body">
+              <h3>Janpath Market</h3>
+              <p>Street stalls for handicrafts, silver jewelry, and casual wear off Connaught Place.</p>
+              <span class="spot__area">Nearest: Janpath • Violet Line • ~3 km • Est. Cab: ₹90–₹140</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Violet Line</span>
+              <span class="dist">~3 km</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03. DELHI MUSEUMS -->
+    <section class="cat" id="museums">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">03</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="dl_c3_k">Galleries &amp; history</p>
+            <h2 data-i18n="dl_c3_h">Delhi <em>Museums</em>.</h2>
+            <p data-i18n="dl_c3_p">Verify opening hours, gallery access, and weekly closure days before visiting; cab fares are one-way estimates from New Delhi Railway Station.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">18</span>
+            <div class="spot__body">
+              <h3>National Museum</h3>
+              <p>Artifacts spanning Indus Valley civilization, Buddhist art, textiles, and manuscripts.</p>
+              <span class="spot__area">Nearest: Udyog Bhawan / Central Secretariat • ~4.5 km • Est. Cab: ₹130–₹190</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow / Violet</span>
+              <span class="dist">~4.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">19</span>
+            <div class="spot__body">
+              <h3>National Rail Museum</h3>
+              <p>Indoor and outdoor collection of historic locomotives, carriages, and toy train rides.</p>
+              <span class="spot__area">Nearest: Durgabai Deshmukh South Campus • Pink Line • ~11 km • Est. Cab: ₹260–₹360</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Pink Line</span>
+              <span class="dist">~11 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">20</span>
+            <div class="spot__body">
+              <h3>National Gallery of Modern Art (NGMA)</h3>
+              <p>Modern and contemporary Indian paintings, sculptures, and rotating exhibitions near India Gate.</p>
+              <span class="spot__area">Nearest: Khan Market / Central Secretariat • ~5 km • Est. Cab: ₹140–₹210</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Violet Line</span>
+              <span class="dist">~5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">21</span>
+            <div class="spot__body">
+              <h3>National Crafts Museum &amp; Hastkala Academy</h3>
+              <p>Village-style courtyards showcasing traditional textiles, pottery, and live artisan stalls.</p>
+              <span class="spot__area">Nearest: Supreme Court • Blue Line • ~6.5 km • Est. Cab: ₹170–₹240</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Blue Line</span>
+              <span class="dist">~6.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">22</span>
+            <div class="spot__body">
+              <h3>Pradhanmantri Sangrahalaya</h3>
+              <p>Interactive museum at Teen Murti Bhavan chronicling India's Prime Ministers.</p>
+              <span class="spot__area">Nearest: Lok Kalyan Marg • Yellow Line • ~7.5 km • Est. Cab: ₹190–₹270</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow Line</span>
+              <span class="dist">~7.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">23</span>
+            <div class="spot__body">
+              <h3>Indira Gandhi Memorial Museum</h3>
+              <p>Former residence preserved with archival photographs and personal memorabilia.</p>
+              <span class="spot__area">Nearest: Lok Kalyan Marg • Yellow Line • ~7 km • Est. Cab: ₹180–₹260</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow Line</span>
+              <span class="dist">~7 km</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <div>
+        <p class="footer__brand">GuideX</p>
+        <p class="footer__small" data-i18n="footer_sub">A student project, made with care.</p>
+      </div>
+      <ul class="footer__nav">
+        <li><a href="delhi.html">Delhi</a></li>
+        <li><a href="noida.html">Noida</a></li>
+        <li><a href="gurugram.html">Gurugram</a></li>
+        <li><a href="vrindavan.html">Vrindavan</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> GuideX</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

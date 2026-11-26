@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guidex — Greater Noida / Noida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip_main">Skip to places</a>
+
+  <header class="site-header" id="header">
+    <div class="wrap header__row">
+      <a class="brand brand--reverse" href="index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">GuideX</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="index.html#destinations" data-i18n="nav_dest">Destinations</a>
+        <a href="index.html#mood" data-i18n="nav_mood">Pick by mood</a>
+        <a href="index.html#notes" data-i18n="nav_notes">Travel notes</a>
+        <div class="language-picker">
+          <span class="lang-badge" id="active-lang-badge">EN</span>
+          <label for="language-select" class="visually-hidden">Choose language</label>
+          <select id="language-select" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+          </select>
+        </div>
+        <a class="nav__cta" href="index.html#destinations" data-i18n="nav_cta">Plan a trip</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--city">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="crumbs"><a href="index.html" data-i18n="crumb_home">Home</a> / <span data-i18n="nd_name">Greater Noida / Noida</span></p>
+          <p class="kicker" data-i18n="nd_kicker">Blue, Magenta &amp; Aqua lines</p>
+          <h1 data-i18n="nd_h1">Wide avenues, bird walks, and <em>easy</em> days out.</h1>
+          <p class="lead" data-i18n="nd_lead">Practical metro stops, lines, and approximate distances across Noida and Greater Noida—covering shopping hubs, parks, wetlands, and entertainment spots.</p>
+
+          <div class="jump">
+            <a href="#noida"><span data-i18n="nd_jump_1">Noida</span> <small>01</small></a>
+            <a href="#greater-noida"><span data-i18n="nd_jump_2">Greater Noida</span> <small>02</small></a>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="arch" style="--img: url('https://i.pinimg.com/1200x/05/76/43/0576439a96d9bdbf5a708526da3407b2.jpg')"></div>
+          <figure class="polaroid" style="--img: url('https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80')">
+            <span data-i18n="nd_polaroid">DLF Mall &amp; Botanical Garden</span>
+          </figure>
+          <span class="scribble" data-i18n="nd_scribble">check metro line,<br>plan last-mile</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts">
+      <div class="wrap">
+        <div class="facts__grid reveal">
+          <div class="fact">
+            <b data-i18n="nd_f1_b">8 Spots</b>
+            <span data-i18n="nd_f1_s">Noida stops along Blue and Magenta metro lines.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="nd_f2_b">8 Spots</b>
+            <span data-i18n="nd_f2_s">Greater Noida stops along Aqua line &amp; road links.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="nd_f3_b">0.2 – 4 km</b>
+            <span data-i18n="nd_f3_s">Typical metro-to-spot distances on central stops.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="nd_f4_b">Auto / Cab</b>
+            <span data-i18n="nd_f4_s">Recommended for Surajpur Wetland, Gaur City Mall &amp; BIC.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. NOIDA -->
+    <section class="cat cat--tint" id="noida">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">01</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="nd_c1_k">Noida — places to visit</p>
+            <h2 data-i18n="nd_c1_h">Noida <em>Stops</em>.</h2>
+            <p data-i18n="nd_c1_p">Nearest metro stations, metro lines, and approximate distances for Noida attractions.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">01</span>
+            <div class="spot__body">
+              <h3>DLF Mall of India</h3>
+              <p>Large shopping, dining, and entertainment hub in Sector 18.</p>
+              <span class="spot__area">Nearest: Noida Sector 18 • Blue Line • ~0.4 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Blue Line</span>
+              <span class="dist">~0.4 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">02</span>
+            <div class="spot__body">
+              <h3>Botanical Garden</h3>
+              <p>Lush botanical grounds and major Blue/Magenta Line interchange hub.</p>
+              <span class="spot__area">Nearest: Botanical Garden • Blue &amp; Magenta Line • ~0.2 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Blue / Magenta</span>
+              <span class="dist">~0.2 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">03</span>
+            <div class="spot__body">
+              <h3>Okhla Bird Sanctuary</h3>
+              <p>Riverine wetland and birdwatching spot near the Delhi-Noida border.</p>
+              <span class="spot__area">Nearest: Okhla Bird Sanctuary • Magenta Line • ~1.2 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Magenta Line</span>
+              <span class="dist">~1.2 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">04</span>
+            <div class="spot__body">
+              <h3>Worlds of Wonder &amp; The Great India Place (GIP)</h3>
+              <p>Amusement park and retail complex adjacent to Sector 18.</p>
+              <span class="spot__area">Nearest: Noida Sector 18 • Blue Line • ~0.6 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Blue Line</span>
+              <span class="dist">~0.6 km</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 02. GREATER NOIDA -->
+    <section class="cat cat--dark" id="greater-noida">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">02</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="nd_c2_k">Greater Noida — places to visit</p>
+            <h2 data-i18n="nd_c2_h">Greater Noida <em>Stops</em>.</h2>
+            <p data-i18n="nd_c2_p">Aqua line stops and road-access notes for Greater Noida destinations.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">05</span>
+            <div class="spot__body">
+              <h3>City Park &amp; Grand Venice Mall</h3>
+              <p>Central green park and themed shopping arcade in Greater Noida.</p>
+              <span class="spot__area">Nearest: Pari Chowk • Aqua Line • ~1.5 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Aqua Line</span>
+              <span class="dist">~1.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">06</span>
+            <div class="spot__body">
+              <h3>Surajpur Wetland</h3>
+              <p>Quiet marshland habitat for birders; plan an auto or cab for last-mile access.</p>
+              <span class="spot__area">Nearest: Alpha 1 / Delta 1 • Aqua Line + Auto/Cab</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Auto / Cab</span>
+              <span class="dist">Last-mile</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">07</span>
+            <div class="spot__body">
+              <h3>Gaur City Mall</h3>
+              <p>Major retail and cinema stop along the Noida Extension / Greater Noida West corridor.</p>
+              <span class="spot__area">Nearest: Noida Electronic City (Blue) + Auto/Cab</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Auto / Cab</span>
+              <span class="dist">Last-mile</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">08</span>
+            <div class="spot__body">
+              <h3>Buddh International Circuit (BIC)</h3>
+              <p>Motorsport circuit along the Yamuna Expressway corridor; best reached by cab or car.</p>
+              <span class="spot__area">Nearest: Pari Chowk (Aqua) + Cab/Car</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Cab / Car</span>
+              <span class="dist">Expressway</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <div>
+        <p class="footer__brand">GuideX</p>
+        <p class="footer__small" data-i18n="footer_sub">A student project, made with care.</p>
+      </div>
+      <ul class="footer__nav">
+        <li><a href="delhi.html">Delhi</a></li>
+        <li><a href="noida.html">Noida</a></li>
+        <li><a href="gurugram.html">Gurugram</a></li>
+        <li><a href="vrindavan.html">Vrindavan</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> GuideX</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

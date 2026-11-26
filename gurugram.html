@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guidex — Gurugram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip_main">Skip to places</a>
+
+  <header class="site-header" id="header">
+    <div class="wrap header__row">
+      <a class="brand brand--reverse" href="index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">GuideX</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="index.html#destinations" data-i18n="nav_dest">Destinations</a>
+        <a href="index.html#mood" data-i18n="nav_mood">Pick by mood</a>
+        <a href="index.html#notes" data-i18n="nav_notes">Travel notes</a>
+        <div class="language-picker">
+          <span class="lang-badge" id="active-lang-badge">EN</span>
+          <label for="language-select" class="visually-hidden">Choose language</label>
+          <select id="language-select" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+          </select>
+        </div>
+        <a class="nav__cta" href="index.html#destinations" data-i18n="nav_cta">Plan a trip</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--city">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="crumbs"><a href="index.html" data-i18n="crumb_home">Home</a> / <span data-i18n="gg_name">Gurugram</span></p>
+          <p class="kicker" data-i18n="gg_kicker">Rapid Metro, Yellow Line &amp; Aravali</p>
+          <h1 data-i18n="gg_h1">Glass towers, cafe lanes, and <em>Aravali</em> trails.</h1>
+          <p class="lead" data-i18n="gg_lead">From Cyber Hub and Sector 29 hangouts to Sultanpur Bird Sanctuary and Damdama Lake—with metro links and distances.</p>
+
+          <div class="jump">
+            <a href="#hubs"><span data-i18n="gg_jump_1">Urban Hubs</span> <small>01</small></a>
+            <a href="#nature"><span data-i18n="gg_jump_2">Nature &amp; Outskirts</span> <small>02</small></a>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="arch" style="--img: url('https://i.pinimg.com/736x/74/f0/e7/74f0e726c6d81548305f5c0ede55bf2d.jpg')"></div>
+          <figure class="polaroid" style="--img: url('https://i.pinimg.com/736x/30/49/45/304945ad71aa93946978e915692515b9.jpg')">
+            <span data-i18n="gg_polaroid">Cyber Hub &amp; Aravali</span>
+          </figure>
+          <span class="scribble" data-i18n="gg_scribble">for outskirts stops,<br>take a cab or auto</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts">
+      <div class="wrap">
+        <div class="facts__grid reveal">
+          <div class="fact">
+            <b data-i18n="gg_f1_b">10 Spots</b>
+            <span data-i18n="gg_f1_s">Metro-connected hangouts and outskirts nature escapes.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="gg_f2_b">0.2 – 24 km</b>
+            <span data-i18n="gg_f2_s">Central metro stops and outskirts road distances.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="gg_f3_b">Rapid / Yellow</b>
+            <span data-i18n="gg_f3_s">Primary metro lines for Cyber Hub, MG Road, Galleria &amp; Sector 29.</span>
+          </div>
+          <div class="fact">
+            <b data-i18n="gg_f4_b">Morning / Eve</b>
+            <span data-i18n="gg_f4_s">Bird sanctuaries are best in the morning; food hubs in the evening.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. URBAN HUBS -->
+    <section class="cat cat--tint" id="hubs">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">01</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="gg_c1_k">Dining, shopping &amp; arts</p>
+            <h2 data-i18n="gg_c1_h">Urban <em>Hubs</em>.</h2>
+            <p data-i18n="gg_c1_p">Major hangout, dining, and shopping stops near Rapid and Yellow Metro stations.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">01</span>
+            <div class="spot__body">
+              <h3>DLF Cyber Hub</h3>
+              <p>Open-air dining, cafes, and evening hangout plaza in Cyber City.</p>
+              <span class="spot__area">Nearest: IndusInd Bank Cyber City • Rapid Metro • ~0.2 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Rapid Metro</span>
+              <span class="dist">~0.2 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">02</span>
+            <div class="spot__body">
+              <h3>Leisure Valley Park &amp; Sector 29</h3>
+              <p>Green park promenade right beside Gurugram's busiest dining and nightlife district.</p>
+              <span class="spot__area">Nearest: IFFCO Chowk • Yellow Line • ~1.2 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow Line</span>
+              <span class="dist">~1.2 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">03</span>
+            <div class="spot__body">
+              <h3>Galleria Market (DLF Phase IV)</h3>
+              <p>Popular open-air neighborhood market with bakeries, cafes, and boutiques.</p>
+              <span class="spot__area">Nearest: Phase 1 / IFFCO Chowk • Rapid / Yellow Line • ~1.5 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Rapid / Yellow</span>
+              <span class="dist">~1.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">04</span>
+            <div class="spot__body">
+              <h3>Ambience Mall</h3>
+              <p>Large multi-level shopping and entertainment complex near the Delhi-Gurugram border.</p>
+              <span class="spot__area">Nearest: Moulsari Avenue • Rapid Metro • ~0.5 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Rapid Metro</span>
+              <span class="dist">~0.5 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">05</span>
+            <div class="spot__body">
+              <h3>Museo Camera</h3>
+              <p>Photography museum, vintage camera gallery, and specialty coffee space in DLF Phase IV.</p>
+              <span class="spot__area">Nearest: Phase 1 • Rapid Metro • ~1.4 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Rapid Metro</span>
+              <span class="dist">~1.4 km</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 02. NATURE & OUTSKIRTS -->
+    <section class="cat cat--dark" id="nature">
+      <div class="wrap">
+        <div class="cat__head reveal">
+          <span class="cat__no">02</span>
+          <div class="cat__title">
+            <p class="kicker" data-i18n="gg_c2_k">Lakes, trails &amp; sanctuaries</p>
+            <h2 data-i18n="gg_c2_h">Nature &amp; <em>Outskirts</em>.</h2>
+            <p data-i18n="gg_c2_p">Take a cab or auto for last-mile connectivity to Aravali and outskirts destinations.</p>
+          </div>
+        </div>
+
+        <ol class="spots">
+          <li class="spot reveal">
+            <span class="spot__no">06</span>
+            <div class="spot__body">
+              <h3>Aravali Biodiversity Park</h3>
+              <p>Restored native forest trails and morning walking loops near Guru Dronacharya.</p>
+              <span class="spot__area">Nearest: Guru Dronacharya • Yellow Line • ~1.2 km</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Yellow Line</span>
+              <span class="dist">~1.2 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">07</span>
+            <div class="spot__body">
+              <h3>Sultanpur National Park</h3>
+              <p>Winter migratory bird sanctuary with watchtowers and walking trails.</p>
+              <span class="spot__area">Nearest: Millennium City Centre (Yellow) + Cab (~18 km)</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Cab / Car</span>
+              <span class="dist">~18 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">08</span>
+            <div class="spot__body">
+              <h3>Damdama Lake</h3>
+              <p>Natural lake nestled against the Aravali hills, popular for day outings.</p>
+              <span class="spot__area">Nearest: Millennium City Centre (Yellow) + Cab (~24 km)</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Cab / Car</span>
+              <span class="dist">~24 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">09</span>
+            <div class="spot__body">
+              <h3>Leopard Trail (Aravali Foothills)</h3>
+              <p>Scenic winding hill road and cycling/morning drive stretch off Southern Peripheral Road.</p>
+              <span class="spot__area">Nearest: Sector 55–56 • Rapid Metro + Auto/Cab (~7 km)</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Auto / Cab</span>
+              <span class="dist">~7 km</span>
+            </div>
+          </li>
+
+          <li class="spot reveal">
+            <span class="spot__no">10</span>
+            <div class="spot__body">
+              <h3>Heritage Transport Museum</h3>
+              <p>Expansive museum of vintage cars, aviation, railways, and Indian transport history in Taoru.</p>
+              <span class="spot__area">Nearest: Millennium City Centre (Yellow) + Cab (~35 km)</span>
+            </div>
+            <div class="spot__side">
+              <span class="tag">Cab / Car</span>
+              <span class="dist">~35 km</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <div>
+        <p class="footer__brand">GuideX</p>
+        <p class="footer__small" data-i18n="footer_sub">A student project, made with care.</p>
+      </div>
+      <ul class="footer__nav">
+        <li><a href="delhi.html">Delhi</a></li>
+        <li><a href="noida.html">Noida</a></li>
+        <li><a href="gurugram.html">Gurugram</a></li>
+        <li><a href="vrindavan.html">Vrindavan</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> GuideX</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
